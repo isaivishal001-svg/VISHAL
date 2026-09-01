@@ -1,0 +1,116 @@
+/* ==========================================================================
+   CSS VARIABLES & DESIGN TOKENS
+   Theme: Deep Slate / Cyber Navy with Teal / Cyan / Emerald Accents
+   ========================================================================== */
+
+:root {
+  /* Color Palette - Dark Base */
+  --bg-primary: #070b14;
+  --bg-secondary: #0c1427;
+  --bg-tertiary: #111e38;
+  --bg-card: rgba(15, 23, 42, 0.75);
+  --bg-card-hover: rgba(22, 36, 65, 0.85);
+  --bg-glass: rgba(11, 19, 38, 0.7);
+  --bg-input: rgba(15, 23, 42, 0.9);
+  
+  /* Borders & Dividers */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-card: rgba(255, 255, 255, 0.12);
+  --border-active: rgba(20, 184, 166, 0.4);
+  
+  /* Text Colors */
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --text-inverse: #030712;
+  
+  /* Primary Accent: Default Teal / Cyan */
+  --accent-primary: #14b8a6;
+  --accent-secondary: #06b6d4;
+  --accent-tertiary: #10b981;
+  --accent-glow: rgba(20, 184, 166, 0.35);
+  --accent-glow-sm: rgba(20, 184, 166, 0.15);
+  --accent-gradient: linear-gradient(135deg, #38bdf8 0%, #14b8a6 50%, #10b981 100%);
+  --accent-gradient-hover: linear-gradient(135deg, #0284c7 0%, #0d9488 50%, #059669 100%);
+  
+  /* Status Colors */
+  --status-success: #10b981;
+  --status-warning: #f59e0b;
+  --status-info: #38bdf8;
+  --status-error: #ef4444;
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Outfit', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+  
+  /* Spacing */
+  --section-padding-y: 6rem;
+  --section-padding-x: 1.5rem;
+  --container-max-width: 1200px;
+  
+  /* Shadows & Glass Effects */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.45);
+  --shadow-glow: 0 0 30px var(--accent-glow);
+  --glass-blur: blur(16px);
+  --glass-border: 1px solid var(--border-card);
+  
+  /* Transitions */
+  --transition-fast: 0.18s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  
+  /* Border Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 9999px;
+  
+  /* Z-Index Hierarchy */
+  --z-background: -1;
+  --z-base: 1;
+  --z-card: 10;
+  --z-sticky: 100;
+  --z-modal: 1000;
+  --z-toast: 1100;
+}
+
+/* ==========================================================================
+   ACCENT THEME PRESETS (User Selectable)
+   ========================================================================== */
+
+/* Emerald Green Theme */
+[data-theme="emerald"] {
+  --accent-primary: #10b981;
+  --accent-secondary: #059669;
+  --accent-tertiary: #34d399;
+  --accent-glow: rgba(16, 185, 129, 0.35);
+  --accent-glow-sm: rgba(16, 185, 129, 0.15);
+  --border-active: rgba(16, 185, 129, 0.45);
+  --accent-gradient: linear-gradient(135deg, #34d399 0%, #10b981 50%, #059669 100%);
+}
+
+/* Electric Cyan / Blue Theme */
+[data-theme="cyan"] {
+  --accent-primary: #06b6d4;
+  --accent-secondary: #0284c7;
+  --accent-tertiary: #38bdf8;
+  --accent-glow: rgba(6, 182, 212, 0.35);
+  --accent-glow-sm: rgba(6, 182, 212, 0.15);
+  --border-active: rgba(6, 182, 212, 0.45);
+  --accent-gradient: linear-gradient(135deg, #38bdf8 0%, #06b6d4 50%, #0284c7 100%);
+}
+
+/* Cyber Violet / Purple Theme */
+[data-theme="violet"] {
+  --accent-primary: #8b5cf6;
+  --accent-secondary: #6366f1;
+  --accent-tertiary: #a855f7;
+  --accent-glow: rgba(139, 92, 246, 0.35);
+  --accent-glow-sm: rgba(139, 92, 246, 0.15);
+  --border-active: rgba(139, 92, 246, 0.45);
+  --accent-gradient: linear-gradient(135deg, #c084fc 0%, #8b5cf6 50%, #6366f1 100%);
+}
